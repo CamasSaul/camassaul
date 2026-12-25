@@ -1,6 +1,6 @@
 Spanish version -> [here](README.es.md)
 
-# Hi! 👋
+# Hi!
 I'm Saul, **Backend Developer**.
 
 ## My projects:
